@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Electro Cantabria | Electricistas en Torrelavega — Urgencias 24h</title>
+<meta name="description" content="Electricistas en Torrelavega y toda Cantabria. Instalaciones eléctricas, cuadros, industrial, domótica y energía solar. Urgencias 24h. Presupuesto gratis. Llama al 942 000 000.">
+<meta name="keywords" content="electricistas torrelavega, electricista torrelavega, electricistas cantabria, electricistas santander, urgencias electricista torrelavega, instalaciones electricas torrelavega">
+<meta property="og:title" content="Electro Cantabria — Electricistas en Torrelavega y Cantabria">
+<meta property="og:description" content="18 años de experiencia. Instalaciones, cuadros, industrial, domótica y solar. Urgencias 24h. Presupuesto gratis.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta name="geo.region" content="ES-CB">
+<meta name="geo.placename" content="Torrelavega">
+<link rel="canonical" href="https://www.electrocantabria.es/">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Electrician",
+  "name": "Electro Cantabria",
+  "telephone": "+34942000000",
+  "email": "info@electrocantabria.es",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Calle Mayor 45",
+    "addressLocality": "Torrelavega",
+    "addressRegion": "Cantabria",
+    "postalCode": "39300",
+    "addressCountry": "ES"
+  },
+  "url": "https://www.electrocantabria.es",
+  "openingHours": ["Mo-Fr 08:00-20:00","Sa 09:00-14:00"],
+  "priceRange": "€€",
+  "areaServed": ["Torrelavega","Santander","Cantabria"],
+  "description": "Electricistas profesionales en Torrelavega con 18 años de experiencia.",
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Servicios de electricidad",
+    "itemListElement": [
+      {"@type":"Offer","name":"Instalaciones eléctricas"},
+      {"@type":"Offer","name":"Cuadros eléctricos"},
+      {"@type":"Offer","name":"Electricidad industrial"},
+      {"@type":"Offer","name":"Urgencias 24h"},
+      {"@type":"Offer","name":"Domótica"},
+      {"@type":"Offer","name":"Energía solar"}
+    ]
+  }
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;600;700&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --y: #FFD700;
+  --yd: #E6C200;
+  --yg: rgba(255,215,0,.25);
+  --b: #0A0A0A;
+  --b2: #111;
+  --b3: #1A1A1A;
+  --b4: #222;
+  --w: #fff;
+  --ws: rgba(255,255,255,.85);
+  --wm: rgba(255,255,255,.5);
+  --fd: 'Bebas Neue', sans-serif;
+  --fh: 'Barlow Condensed', sans-serif;
+  --fb: 'DM Sans', sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--b);color:var(--w);font-family:var(--fb);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+
+.container{max-width:1200px;margin:0 auto;padding:0 1.5rem}
+
+.btn-pri{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--y);color:var(--b);
+  font-family:var(--fh);font-weight:700;font-size:1.05rem;
+  letter-spacing:.06em;text-transform:uppercase;
+  padding:.95rem 2rem;border:none;cursor:pointer;
+  clip-path:polygon(0 0,calc(100% - 12px) 0,100% 100%,12px 100%);
+  transition:all .2s
+}
+.btn-pri:hover{background:var(--w);transform:translateY(-2px);box-shadow:0 8px 32px var(--yg)}
+
+.btn-out{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:transparent;color:var(--w);
+  font-family:var(--fh);font-weight:600;font-size:1.05rem;
+  letter-spacing:.06em;text-transform:uppercase;
+  padding:.9rem 2rem;border:2px solid rgba(255,255,255,.5);
+  cursor:pointer;transition:all .2s
+}
+.btn-out:hover{border-color:var(--y);color:var(--y)}
+
+.tag{
+  display:inline-block;
+  font-family:var(--fh);font-size:.82rem;font-weight:600;
+  letter-spacing:.2em;text-transform:uppercase;
+  color:var(--y);border-left:3px solid var(--y);padding-left:.75rem;margin-bottom:1rem
+}
+
+.fi{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.fi.vis{opacity:1;transform:none}
+
+/* ── NAVBAR ── */
+.nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  padding:1rem 0;transition:all .3s
+}
+.nav.sc{background:rgba(10,10,10,.97);border-bottom:1px solid rgba(255,215,0,.12);backdrop-filter:blur(10px)}
+.nav-in{display:flex;align-items:center;justify-content:space-between}
+.nav-logo{display:flex;align-items:center;gap:.6rem}
+.nav-bolt{
+  width:34px;height:34px;background:var(--y);
+  clip-path:polygon(50% 0%,0% 100%,40% 65%,20% 100%,70% 35%,50% 60%,100% 0%)
+}
+.nav-brand{font-family:var(--fd);font-size:1.55rem;letter-spacing:.05em}
+.nav-brand span{color:var(--y)}
+.nav-links{display:flex;align-items:center;gap:2rem;list-style:none}
+.nav-links a{
+  font-family:var(--fh);font-weight:600;font-size:.92rem;
+  letter-spacing:.08em;text-transform:uppercase;
+  color:var(--ws);transition:color .2s
+}
+.nav-links a:hover{color:var(--y)}
+.nav-tel{
+  display:flex;align-items:center;gap:.45rem;
+  font-family:var(--fh);font-weight:700;font-size:1.1rem;
+  letter-spacing:.04em;color:var(--y)
+}
+.nav-ham{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:5px}
+.nav-ham span{display:block;width:25px;height:2px;background:var(--w);transition:all .3s}
+
+/* ── HERO ── */
+.hero{
+  position:relative;min-height:100vh;
+  display:flex;align-items:center;
+  overflow:hidden;background:var(--b);
+  padding-top:80px
+}
+.h-bg{position:absolute;inset:0;overflow:hidden}
+.h-grid{
+  position:absolute;inset:0;
+  background-image:
+    linear-gradient(rgba(255,215,0,.04) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,215,0,.04) 1px,transparent 1px);
+  background-size:60px 60px;
+  animation:gridMove 18s linear infinite
+}
+@keyframes gridMove{to{transform:translateY(60px)}}
+.h-glow{
+  position:absolute;top:-20%;right:-10%;width:65%;height:85%;
+  background:radial-gradient(ellipse,rgba(255,215,0,.1) 0%,transparent 70%);
+  pointer-events:none
+}
+.h-eline{
+  position:absolute;height:1px;
+  background:linear-gradient(90deg,transparent,var(--y),transparent);
+  animation:eflow 3.5s linear infinite;opacity:0
+}
+@keyframes eflow{
+  0%{opacity:0;transform:translateX(-100%)}
+  20%{opacity:1}80%{opacity:1}
+  100%{opacity:0;transform:translateX(100vw)}
+}
+.h-bolt{
+  position:absolute;right:5%;top:50%;transform:translateY(-50%);
+  width:clamp(180px,32vw,420px);opacity:.06;pointer-events:none;
+  animation:bpulse 3s ease-in-out infinite
+}
+@keyframes bpulse{0%,100%{opacity:.06}50%{opacity:.13}}
+
+.h-content{position:relative;z-index:2;width:100%}
+
+.h-badge{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,215,0,.08);border:1px solid rgba(255,215,0,.25);
+  color:var(--y);font-family:var(--fh);font-size:.82rem;font-weight:600;
+  letter-spacing:.15em;text-transform:uppercase;
+  padding:.45rem 1rem;margin-bottom:1.75rem;
+  animation:fdown .8s ease both
+}
+.h-dot{width:6px;height:6px;background:var(--y);border-radius:50%;animation:blink 1.5s ease infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
+@keyframes fdown{from{opacity:0;transform:translateY(-20px)}to{opacity:1;transform:none}}
+@keyframes fup{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+
+.h-title{
+  font-family:var(--fd);
+  font-size:clamp(4rem,10vw,9.5rem);
+  line-height:.92;letter-spacing:.02em;
+  margin-bottom:1.5rem;
+  animation:fup .8s ease .15s both
+}
+.h-title .ly{color:var(--y);display:block;text-shadow:0 0 60px rgba(255,215,0,.25)}
+.h-title .lw{display:block}
+
+.h-sub{
+  font-size:clamp(1rem,2vw,1.15rem);color:var(--ws);
+  max-width:500px;line-height:1.75;margin-bottom:2.5rem;
+  animation:fup .8s ease .3s both
+}
+.h-ctas{
+  display:flex;flex-wrap:wrap;gap:1rem;margin-bottom:4rem;
+  animation:fup .8s ease .45s both
+}
+.h-stats{
+  display:grid;grid-template-columns:repeat(3,auto);gap:0 3rem;
+  padding:2rem 0;border-top:1px solid rgba(255,255,255,.08);
+  animation:fup .8s ease .6s both
+}
+.h-snum{font-family:var(--fd);font-size:3rem;color:var(--y);line-height:1}
+.h-slabel{font-size:.82rem;color:var(--wm);margin-top:.2rem}
+
+/* ── TICKER ── */
+.ticker{background:var(--y);padding:.9rem 0;overflow:hidden}
+.ticker-in{
+  display:flex;align-items:center;gap:3rem;
+  animation:tick 22s linear infinite;white-space:nowrap
+}
+@keyframes tick{to{transform:translateX(-50%)}}
+.t-item{
+  display:flex;align-items:center;gap:.65rem;
+  font-family:var(--fh);font-weight:700;font-size:.95rem;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--b);flex-shrink:0
+}
+.t-sep{color:var(--b);opacity:.3;font-size:1.4rem;flex-shrink:0}
+
+/* ── SERVICES ── */
+.svc{padding:7rem 0;background:var(--b)}
+.svc-hdr{max-width:600px;margin-bottom:4rem}
+.svc-title{font-family:var(--fd);font-size:clamp(2.5rem,5vw,4rem);line-height:1;margin-bottom:.75rem}
+.svc-title span{color:var(--y)}
+.svc-sub{color:var(--wm);font-size:.95rem;line-height:1.7}
+.svc-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:1.5px;background:rgba(255,215,0,.1)
+}
+.sc{
+  background:var(--b2);padding:2.5rem;position:relative;
+  overflow:hidden;cursor:pointer;transition:background .3s
+}
+.sc::before{
+  content:'';position:absolute;bottom:0;left:0;
+  width:0;height:3px;background:var(--y);transition:width .4s
+}
+.sc:hover{background:var(--b3)}
+.sc:hover::before{width:100%}
+.sc-num{
+  font-family:var(--fd);font-size:4rem;
+  color:rgba(255,215,0,.05);position:absolute;
+  top:.75rem;right:1.5rem;line-height:1;transition:color .3s
+}
+.sc:hover .sc-num{color:rgba(255,215,0,.1)}
+.sc-icon{
+  width:52px;height:52px;
+  background:rgba(255,215,0,.07);border:1px solid rgba(255,215,0,.18);
+  display:flex;align-items:center;justify-content:center;
+  margin-bottom:1.5rem;transition:all .3s
+}
+.sc:hover .sc-icon{background:var(--y);border-color:var(--y)}
+.sc-icon svg{width:26px;height:26px;color:var(--y);transition:color .3s}
+.sc:hover .sc-icon svg{color:var(--b)}
+.sc-ttl{
+  font-family:var(--fh);font-size:1.35rem;font-weight:700;
+  letter-spacing:.05em;text-transform:uppercase;margin-bottom:.65rem
+}
+.sc-desc{color:var(--wm);font-size:.88rem;line-height:1.7}
+.sc-lnk{
+  display:inline-flex;align-items:center;gap:.4rem;
+  color:var(--y);font-family:var(--fh);font-size:.82rem;
+  font-weight:600;letter-spacing:.1em;text-transform:uppercase;
+  margin-top:1.5rem;opacity:0;transform:translateX(-8px);transition:all .3s
+}
+.sc:hover .sc-lnk{opacity:1;transform:none}
+
+/* ── WHY US ── */
+.why{padding:7rem 0;background:var(--b2);position:relative;overflow:hidden}
+.why-ghost{
+  position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+  font-family:var(--fd);font-size:clamp(8rem,20vw,18rem);
+  color:rgba(255,215,0,.02);white-space:nowrap;
+  pointer-events:none;user-select:none;letter-spacing:.1em
+}
+.why-lay{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+.why-title{font-family:var(--fd);font-size:clamp(2.5rem,5vw,4rem);line-height:1;margin-bottom:1.5rem}
+.why-title span{color:var(--y);display:block}
+.why-txt{color:var(--wm);font-size:.95rem;line-height:1.8;margin-bottom:2rem}
+.wi{display:flex;align-items:flex-start;gap:1rem;margin-bottom:1.15rem}
+.wi-ck{
+  width:24px;height:24px;background:var(--y);
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:.1rem
+}
+.wi-ck svg{width:14px;height:14px;color:var(--b)}
+.wi-tx{font-size:.92rem;color:var(--ws);line-height:1.5}
+.wi-tx strong{color:var(--w);display:block;font-weight:500;margin-bottom:.1rem}
+.why-nums{display:grid;grid-template-columns:1fr 1fr;gap:1.5px;background:rgba(255,215,0,.1)}
+.wn{background:var(--b3);padding:2.5rem 2rem;text-align:center;position:relative;overflow:hidden}
+.wn::after{
+  content:'';position:absolute;bottom:0;left:50%;transform:translateX(-50%);
+  width:30%;height:2px;background:var(--y)
+}
+.wn-num{font-family:var(--fd);font-size:3.5rem;color:var(--y);line-height:1;display:block}
+.wn-lbl{
+  font-family:var(--fh);font-size:.85rem;font-weight:600;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--wm);
+  margin-top:.4rem;display:block
+}
+
+/* ── TESTIMONIALS ── */
+.testi{padding:7rem 0;background:var(--b)}
+.testi-hdr{text-align:center;max-width:600px;margin:0 auto 4rem}
+.testi-title{font-family:var(--fd);font-size:clamp(2.5rem,5vw,3.5rem);line-height:1;margin-bottom:.65rem}
+.testi-sub{color:var(--wm);font-size:.9rem}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5px;background:rgba(255,215,0,.07)}
+.tc{background:var(--b2);padding:2.5rem;position:relative}
+.tc-q{
+  font-family:var(--fd);font-size:5rem;color:var(--y);
+  line-height:.8;margin-bottom:1.5rem;display:block
+}
+.tc-stars{display:flex;gap:3px;margin-bottom:1.15rem}
+.tc-stars svg{width:15px;height:15px;color:var(--y);fill:var(--y)}
+.tc-txt{color:var(--ws);font-size:.92rem;line-height:1.75;font-style:italic;margin-bottom:1.75rem}
+.tc-auth{
+  display:flex;align-items:center;gap:1rem;
+  padding-top:1.25rem;border-top:1px solid rgba(255,255,255,.07)
+}
+.tc-av{
+  width:44px;height:44px;background:var(--b4);
+  border:2px solid rgba(255,215,0,.3);
+  display:flex;align-items:center;justify-content:center;
+  font-family:var(--fd);font-size:1.1rem;color:var(--y);flex-shrink:0
+}
+.tc-name{font-family:var(--fh);font-size:.92rem;font-weight:700;letter-spacing:.04em}
+.tc-loc{font-size:.78rem;color:var(--wm);margin-top:.1rem}
+
+/* ── CONTACT ── */
+.cct{padding:7rem 0;background:var(--b2);position:relative;overflow:hidden}
+.cct::before{
+  content:'';position:absolute;top:0;left:0;right:0;
+  height:3px;background:linear-gradient(90deg,transparent,var(--y),transparent)
+}
+.cct-lay{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start}
+.cct-title{font-family:var(--fd);font-size:clamp(2.5rem,5vw,4rem);line-height:1;margin-bottom:.75rem}
+.cct-title span{color:var(--y);display:block}
+.cct-txt{color:var(--wm);font-size:.92rem;line-height:1.7;margin-bottom:2.5rem}
+.cct-info{display:flex;flex-direction:column;gap:1.25rem}
+.cii{display:flex;align-items:flex-start;gap:1rem}
+.cii-ic{
+  width:44px;height:44px;background:rgba(255,215,0,.07);
+  border:1px solid rgba(255,215,0,.18);
+  display:flex;align-items:center;justify-content:center;flex-shrink:0
+}
+.cii-ic svg{width:20px;height:20px;color:var(--y)}
+.cii-lbl{
+  font-family:var(--fh);font-size:.72rem;font-weight:600;
+  letter-spacing:.15em;text-transform:uppercase;color:var(--wm);margin-bottom:.2rem
+}
+.cii-val{font-size:.95rem;font-weight:500;color:var(--w)}
+.cii-val a{color:var(--y);transition:opacity .2s}
+.cii-val a:hover{opacity:.75}
+
+.cform{display:flex;flex-direction:column;gap:1.15rem}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:1.15rem}
+.fg{display:flex;flex-direction:column;gap:.4rem}
+.fg label{
+  font-family:var(--fh);font-size:.75rem;font-weight:600;
+  letter-spacing:.12em;text-transform:uppercase;color:var(--wm)
+}
+.fg input,.fg select,.fg textarea{
+  background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);
+  color:var(--w);font-family:var(--fb);font-size:.92rem;
+  padding:.85rem 1rem;transition:border-color .2s;outline:none;
+  resize:none;width:100%;-webkit-appearance:none
+}
+.fg input::placeholder,.fg textarea::placeholder{color:rgba(255,255,255,.22)}
+.fg input:focus,.fg select:focus,.fg textarea:focus{
+  border-color:var(--y);background:rgba(255,215,0,.03)
+}
+.fg select option{background:var(--b2);color:var(--w)}
+.fsub{
+  width:100%;display:flex;align-items:center;justify-content:center;gap:.5rem;
+  background:var(--y);color:var(--b);
+  font-family:var(--fh);font-weight:700;font-size:1.05rem;
+  letter-spacing:.08em;text-transform:uppercase;
+  padding:1.05rem 2rem;border:none;cursor:pointer;transition:all .2s
+}
+.fsub:hover{background:var(--w);transform:translateY(-2px);box-shadow:0 8px 30px var(--yg)}
+.fwa{
+  display:flex;align-items:center;justify-content:center;gap:.65rem;
+  width:100%;padding:1.05rem 2rem;
+  background:#25D366;color:#fff;
+  font-family:var(--fh);font-weight:700;font-size:1.05rem;
+  letter-spacing:.08em;text-transform:uppercase;
+  border:none;cursor:pointer;transition:all .2s
+}
+.fwa:hover{background:#1db954;transform:translateY(-2px)}
+.fnote{font-size:.78rem;color:var(--wm);text-align:center}
+
+/* ── FOOTER ── */
+.ft{background:#050505;padding:4rem 0 2rem;border-top:1px solid rgba(255,215,0,.1)}
+.ft-top{
+  display:grid;grid-template-columns:2fr 1fr 1fr;gap:4rem;
+  padding-bottom:3rem;border-bottom:1px solid rgba(255,255,255,.05);margin-bottom:2rem
+}
+.ft-logo{display:flex;align-items:center;gap:.6rem;margin-bottom:1rem}
+.ft-bolt{
+  width:30px;height:30px;background:var(--y);
+  clip-path:polygon(50% 0%,0% 100%,40% 65%,20% 100%,70% 35%,50% 60%,100% 0%)
+}
+.ft-brand{font-family:var(--fd);font-size:1.45rem;letter-spacing:.05em}
+.ft-brand span{color:var(--y)}
+.ft-desc{color:var(--wm);font-size:.88rem;line-height:1.7;margin-bottom:1.5rem}
+.ft-tel{font-family:var(--fd);font-size:1.75rem;color:var(--y);letter-spacing:.04em;transition:opacity .2s}
+.ft-tel:hover{opacity:.8}
+.ft-ct{
+  font-family:var(--fh);font-size:.78rem;font-weight:600;
+  letter-spacing:.2em;text-transform:uppercase;color:var(--y);margin-bottom:1.15rem
+}
+.ft-ul{list-style:none;display:flex;flex-direction:column;gap:.6rem}
+.ft-ul li{
+  font-size:.88rem;color:var(--wm);
+  display:flex;align-items:center;gap:.5rem
+}
+.ft-ul li::before{content:'';width:4px;height:4px;background:var(--y);border-radius:50%;flex-shrink:0}
+.ft-bot{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.ft-copy{font-size:.78rem;color:rgba(255,255,255,.2)}
+.ft-copy a{color:rgba(255,215,0,.4);transition:color .2s}
+.ft-copy a:hover{color:var(--y)}
+.ft-badge{
+  display:flex;align-items:center;gap:.5rem;
+  background:rgba(255,215,0,.07);border:1px solid rgba(255,215,0,.18);
+  padding:.35rem .9rem;font-family:var(--fh);font-size:.82rem;
+  font-weight:700;letter-spacing:.1em;color:var(--y)
+}
+
+/* ── WHATSAPP ── */
+.wa-btn{
+  position:fixed;bottom:2rem;right:2rem;
+  width:62px;height:62px;background:#25D366;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 4px 20px rgba(37,211,102,.4);
+  z-index:999;animation:wapulse 2.5s ease infinite;transition:transform .2s
+}
+.wa-btn:hover{transform:scale(1.1)}
+.wa-btn svg{width:32px;height:32px;fill:#fff}
+.wa-tip{
+  position:absolute;right:72px;background:var(--b2);color:var(--w);
+  font-family:var(--fh);font-size:.82rem;font-weight:600;
+  padding:.35rem .75rem;white-space:nowrap;
+  opacity:0;pointer-events:none;transition:opacity .2s;
+  border:1px solid rgba(255,255,255,.1)
+}
+.wa-btn:hover .wa-tip{opacity:1}
+@keyframes wapulse{
+  0%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}
+  70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}
+  100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}
+}
+
+/* ── RESPONSIVE ── */
+@media(max-width:1024px){
+  .why-lay,.cct-lay{grid-template-columns:1fr;gap:3.5rem}
+  .ft-top{grid-template-columns:1fr 1fr;gap:3rem}
+  .svc-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .nav-links{display:none}
+  .nav-ham{display:flex}
+  .h-bolt{display:none}
+  .h-stats{grid-template-columns:repeat(3,1fr);gap:1rem}
+  .svc-grid{grid-template-columns:1fr}
+  .testi-grid{grid-template-columns:1fr}
+  .why-nums{grid-template-columns:1fr 1fr}
+  .frow{grid-template-columns:1fr}
+  .ft-top{grid-template-columns:1fr;gap:2rem}
+  .ft-bot{flex-direction:column;text-align:center}
+  .h-ctas{flex-direction:column;align-items:flex-start}
+  .h-ctas .btn-pri,.h-ctas .btn-out{width:100%;justify-content:center;clip-path:none}
+  .cct-lay{grid-template-columns:1fr;gap:3rem}
+}
+@media(max-width:480px){
+  .h-stats{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="nav" id="nav">
+  <div class="container">
+    <div class="nav-in">
+      <a href="#" class="nav-logo" aria-label="Electro Cantabria inicio">
+        <div class="nav-bolt"></div>
+        <span class="nav-brand">ELECTRO<span>CANTABRIA</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#testimonios">Opiniones</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <div style="display:flex;align-items:center;gap:1rem">
+        <a href="tel:942000000" class="nav-tel" aria-label="Llamar a Electro Cantabria">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 012 2h3a2 2 0 012 1.72c.127.96.361 1.9.7 2.81a2 2 0 01-.45 2.11L6.91 8.27a16 16 0 006.72 6.72l1.63-1.33a2 2 0 012.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg>
+          942 000 000
+        </a>
+        <button class="nav-ham" id="ham" aria-label="Menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="h-bg">
+    <div class="h-grid"></div>
+    <div class="h-glow"></div>
+    <div class="h-eline" style="top:22%;width:38%;animation-delay:0s;animation-duration:4s"></div>
+    <div class="h-eline" style="top:58%;width:28%;animation-delay:1.6s;animation-duration:3.5s"></div>
+    <div class="h-eline" style="top:78%;width:45%;animation-delay:3.1s;animation-duration:4.8s"></div>
+  </div>
+  <svg class="h-bolt" viewBox="0 0 200 400" fill="none" aria-hidden="true">
+    <path d="M120 0L20 220H100L60 400L180 150H100L120 0Z" fill="#FFD700"/>
+  </svg>
+  <div class="container">
+    <div class="h-content">
+      <div class="h-badge">
+        <span class="h-dot"></span>
+        Urgencias 24h · Torrelavega y toda Cantabria
+      </div>
+      <h1 class="h-title">
+        <span class="ly">ELECTRO</span>
+        <span class="lw">CANTABRIA</span>
+      </h1>
+      <p class="h-sub">Su electricista de confianza en Torrelavega desde hace 18 años. Instalaciones, averías y urgencias resueltas con rapidez y sin letra pequeña.</p>
+      <div class="h-ctas">
+        <a href="tel:942000000" class="btn-pri">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 012 2h3a2 2 0 012 1.72c.127.96.361 1.9.7 2.81a2 2 0 01-.45 2.11L6.91 8.27a16 16 0 006.72 6.72l1.63-1.33a2 2 0 012.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg>
+          Llamar ahora
+        </a>
+        <a href="https://wa.me/34600000000?text=Hola%2C%20necesito%20un%20electricista%20en%20Torrelavega.%20%C2%BFEst%C3%A1n%20disponibles%3F" target="_blank" rel="noopener" class="btn-out">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg>
+          Presupuesto por WhatsApp
+        </a>
+      </div>
+      <div class="h-stats">
+        <div>
+          <div class="h-snum" data-count="18">0</div>
+          <div class="h-slabel">Años de experiencia</div>
+        </div>
+        <div>
+          <div class="h-snum" data-count="1200">0</div>
+          <div class="h-slabel">Instalaciones realizadas</div>
+        </div>
+        <div>
+          <div class="h-snum" data-count="24">0</div>
+          <div class="h-slabel">Horas de urgencias</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker" role="marquee" aria-label="Información clave">
+  <div class="ticker-in">
+    <div class="t-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>URGENCIAS ELÉCTRICAS 24H</div>
+    <span class="t-sep">⚡</span>
+    <div class="t-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg>TORRELAVEGA · SANTANDER · CANTABRIA</div>
+    <span class="t-sep">⚡</span>
+    <div class="t-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>PRESUPUESTO GRATIS SIN COMPROMISO</div>
+    <span class="t-sep">⚡</span>
+    <div class="t-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>18 AÑOS DE EXPERIENCIA CERTIFICADA</div>
+    <span class="t-sep">⚡</span>
+    <!-- duplicated for infinite -->
+    <div class="t-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>URGENCIAS ELÉCTRICAS 24H</div>
+    <span class="t-sep">⚡</span>
+    <div class="t-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg>TORRELAVEGA · SANTANDER · CANTABRIA</div>
+    <span class="t-sep">⚡</span>
+    <div class="t-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>PRESUPUESTO GRATIS SIN COMPROMISO</div>
+    <span class="t-sep">⚡</span>
+    <div class="t-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>18 AÑOS DE EXPERIENCIA CERTIFICADA</div>
+    <span class="t-sep">⚡</span>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="svc" id="servicios">
+  <div class="container">
+    <div class="svc-hdr fi">
+      <div class="tag">Nuestros servicios</div>
+      <h2 class="svc-title">TODO LO QUE <span>NECESITA</span></h2>
+      <p class="svc-sub">Desde pequeñas averías hasta grandes instalaciones industriales. En Torrelavega, Santander y toda Cantabria.</p>
+    </div>
+    <div class="svc-grid">
+
+      <div class="sc fi">
+        <span class="sc-num">01</span>
+        <div class="sc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+        <h3 class="sc-ttl">Instalaciones Eléctricas</h3>
+        <p class="sc-desc">Instalaciones completas para viviendas y locales. Cumplimos toda la normativa REBT y entregamos certificado de instalación incluido.</p>
+        <a href="#contacto" class="sc-lnk">Pedir presupuesto <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+
+      <div class="sc fi" style="transition-delay:.08s">
+        <span class="sc-num">02</span>
+        <div class="sc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+        <h3 class="sc-ttl">Cuadros Eléctricos</h3>
+        <p class="sc-desc">Instalación, ampliación y reparación de cuadros eléctricos. Ponemos en regla su cuadro y protegemos toda su instalación.</p>
+        <a href="#contacto" class="sc-lnk">Pedir presupuesto <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+
+      <div class="sc fi" style="transition-delay:.16s">
+        <span class="sc-num">03</span>
+        <div class="sc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 20V8l6-5 6 5v12M14 20V12h6v8"/><path d="M10 20v-6h4v6"/></svg></div>
+        <h3 class="sc-ttl">Electricidad Industrial</h3>
+        <p class="sc-desc">Instalaciones para naves, fábricas y locales comerciales. Maquinaria, automatismos, líneas de fuerza y mantenimiento preventivo.</p>
+        <a href="#contacto" class="sc-lnk">Pedir presupuesto <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+
+      <div class="sc fi" style="transition-delay:.24s">
+        <span class="sc-num">04</span>
+        <div class="sc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+        <h3 class="sc-ttl">Urgencias 24 Horas</h3>
+        <p class="sc-desc">Avería a cualquier hora, festivo o madrugada: le atendemos. Sin recargo abusivo. En Torrelavega llegamos en menos de 60 minutos.</p>
+        <a href="tel:942000000" class="sc-lnk">Llamar ahora <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+
+      <div class="sc fi" style="transition-delay:.32s">
+        <span class="sc-num">05</span>
+        <div class="sc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+        <h3 class="sc-ttl">Domótica</h3>
+        <p class="sc-desc">Controle su hogar desde el móvil. Iluminación inteligente, persianas automáticas, climatización y seguridad con tecnología KNX y Zigbee.</p>
+        <a href="#contacto" class="sc-lnk">Pedir presupuesto <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+
+      <div class="sc fi" style="transition-delay:.4s">
+        <span class="sc-num">06</span>
+        <div class="sc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg></div>
+        <h3 class="sc-ttl">Energía Solar</h3>
+        <p class="sc-desc">Instalación de placas solares para viviendas y empresas en Cantabria. Gestión de subvenciones incluida. Amortización en 4–6 años.</p>
+        <a href="#contacto" class="sc-lnk">Pedir presupuesto <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+
+    </div>
+    <div style="margin-top:2.5rem;text-align:center" class="fi">
+      <a href="https://wa.me/34600000000?text=Hola%2C%20quiero%20pedir%20presupuesto%20para%20un%20servicio%20el%C3%A9ctrico%20en%20Torrelavega." target="_blank" rel="noopener" class="btn-pri">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg>
+        Consultar por WhatsApp — Respuesta en menos de 2h
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why" id="nosotros">
+  <div class="why-ghost">EXPERTOS</div>
+  <div class="container">
+    <div class="why-lay">
+      <div class="fi">
+        <div class="tag">Por qué elegirnos</div>
+        <h2 class="why-title">18 AÑOS<br><span>ENCENDIENDO</span>CANTABRIA</h2>
+        <p class="why-txt">Somos electricistas de Torrelavega que conocemos cada barrio, cada norma y cada trámite. No somos una franquicia ni una empresa de fuera: somos sus vecinos.</p>
+        <div>
+          <div class="wi"><div class="wi-ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><div class="wi-tx"><strong>Presupuesto cerrado antes de empezar</strong>Sin sorpresas en la factura. Lo que firmamos, lo que cobramos.</div></div>
+          <div class="wi"><div class="wi-ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><div class="wi-tx"><strong>Garantía de 2 años en materiales y mano de obra</strong>Si algo falla en ese plazo, lo arreglamos sin coste.</div></div>
+          <div class="wi"><div class="wi-ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><div class="wi-tx"><strong>Certificados y legalizados ante Industria</strong>Toda la documentación en regla para vivienda, local o empresa.</div></div>
+          <div class="wi"><div class="wi-ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><div class="wi-tx"><strong>Seguro de responsabilidad civil incluido</strong>Trabajamos cubiertos para que usted no tenga ningún riesgo.</div></div>
+          <div class="wi"><div class="wi-ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><div class="wi-tx"><strong>Sin coste de desplazamiento en Torrelavega</strong>Precio cerrado, sin extras ni sorpresas desde el primer momento.</div></div>
+        </div>
+      </div>
+      <div class="fi" style="transition-delay:.2s">
+        <div class="why-nums">
+          <div class="wn"><span class="wn-num" data-count="18">0</span><span class="wn-lbl">Años en activo</span></div>
+          <div class="wn"><span class="wn-num" data-count="1200">0</span><span class="wn-lbl">Instalaciones</span></div>
+          <div class="wn"><span class="wn-num" data-count="24">0</span><span class="wn-lbl">Horas disponible</span></div>
+          <div class="wn"><span class="wn-num" data-count="98">0</span><span class="wn-lbl">% Satisfacción</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testi" id="testimonios">
+  <div class="container">
+    <div class="testi-hdr fi">
+      <div class="tag">Lo que dicen de nosotros</div>
+      <h2 class="testi-title">CLIENTES <span style="color:var(--y)">SATISFECHOS</span></h2>
+      <p class="testi-sub">Más de 1.200 trabajos realizados en Cantabria — esto es lo que nos dicen</p>
+    </div>
+    <div class="testi-grid">
+      <div class="tc fi">
+        <span class="tc-q">"</span>
+        <div class="tc-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+        <p class="tc-txt">Llamé a las 11 de la noche por un cortocircuito que me dejó sin luz. En menos de 45 minutos ya tenían a alguien en la puerta. Lo arreglaron esa misma noche y el precio fue exactamente lo que me dijeron. Sin sorpresas.</p>
+        <div class="tc-auth"><div class="tc-av">MR</div><div><div class="tc-name">María R.</div><div class="tc-loc">Torrelavega, Cantabria</div></div></div>
+      </div>
+      <div class="tc fi" style="transition-delay:.12s">
+        <span class="tc-q">"</span>
+        <div class="tc-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+        <p class="tc-txt">Instalamos placas solares con ellos este verano. Nos gestionaron toda la subvención, hicieron la instalación en un solo día y desde entonces nuestra factura ha bajado más del 60%. Muy profesionales.</p>
+        <div class="tc-auth"><div class="tc-av">JP</div><div><div class="tc-name">Javier P.</div><div class="tc-loc">Santander, Cantabria</div></div></div>
+      </div>
+      <div class="tc fi" style="transition-delay:.24s">
+        <span class="tc-q">"</span>
+        <div class="tc-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+        <p class="tc-txt">Tenemos un taller y contratamos su mantenimiento eléctrico preventivo. Llevan 3 años sin que hayamos tenido un solo problema grave. Vienen puntual, dejan todo limpio y dan mucha confianza.</p>
+        <div class="tc-auth"><div class="tc-av">AL</div><div><div class="tc-name">Antonio L.</div><div class="tc-loc">Reocín, Cantabria</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="cct" id="contacto">
+  <div class="container">
+    <div class="cct-lay">
+      <div class="fi">
+        <div class="tag">Contacto</div>
+        <h2 class="cct-title">¿LISTO PARA<span>EMPEZAR?</span></h2>
+        <p class="cct-txt">Cuéntenos qué necesita y le respondemos con un presupuesto cerrado en menos de 24 horas. Sin letra pequeña, sin sorpresas.</p>
+        <div class="cct-info">
+          <div class="cii">
+            <div class="cii-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 012 2h3a2 2 0 012 1.72c.127.96.361 1.9.7 2.81a2 2 0 01-.45 2.11L6.91 8.27a16 16 0 006.72 6.72l1.63-1.33a2 2 0 012.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg></div>
+            <div><div class="cii-lbl">Teléfono</div><div class="cii-val"><a href="tel:942000000">942 000 000</a></div></div>
+          </div>
+          <div class="cii">
+            <div class="cii-ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg></div>
+            <div><div class="cii-lbl">WhatsApp</div><div class="cii-val"><a href="https://wa.me/34600000000" target="_blank" rel="noopener">600 000 000</a> — Respuesta rápida</div></div>
+          </div>
+          <div class="cii">
+            <div class="cii-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+            <div><div class="cii-lbl">Email</div><div class="cii-val"><a href="mailto:info@electrocantabria.es">info@electrocantabria.es</a></div></div>
+          </div>
+          <div class="cii">
+            <div class="cii-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div><div class="cii-lbl">Dirección</div><div class="cii-val"><a href="https://www.google.com/maps/search/Calle+Mayor+45+Torrelavega" target="_blank" rel="noopener">Calle Mayor 45, Torrelavega</a></div></div>
+          </div>
+          <div class="cii">
+            <div class="cii-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+            <div><div class="cii-lbl">Horario</div><div class="cii-val" style="color:var(--ws);font-size:.88rem">Lun–Vie: 8:00–20:00 · Sáb: 9:00–14:00<br><span style="color:var(--y);font-weight:600">Urgencias 24h todos los días</span></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="fi" style="transition-delay:.2s">
+        <form class="cform" id="cform" novalidate>
+          <div class="frow">
+            <div class="fg"><label for="nombre">Nombre *</label><input type="text" id="nombre" name="nombre" placeholder="Su nombre" required></div>
+            <div class="fg"><label for="telefono">Teléfono *</label><input type="tel" id="telefono" name="telefono" placeholder="600 000 000" required></div>
+          </div>
+          <div class="fg">
+            <label for="servicio">Servicio que necesita</label>
+            <select id="servicio" name="servicio">
+              <option value="">— Seleccione un servicio —</option>
+              <option>Instalación eléctrica</option>
+              <option>Cuadro eléctrico</option>
+              <option>Electricidad industrial</option>
+              <option>Urgencia eléctrica</option>
+              <option>Domótica</option>
+              <option>Energía solar</option>
+              <option>Otro</option>
+            </select>
+          </div>
+          <div class="fg">
+            <label for="mensaje">Cuéntenos qué necesita</label>
+            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Describa brevemente el trabajo o la avería..."></textarea>
+          </div>
+          <button type="submit" class="fsub">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            Solicitar presupuesto gratis
+          </button>
+          <a href="https://wa.me/34600000000?text=Hola%2C%20quiero%20solicitar%20presupuesto%20para%20un%20trabajo%20el%C3%A9ctrico." target="_blank" rel="noopener" class="fwa">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg>
+            O escríbanos por WhatsApp ahora
+          </a>
+          <p class="fnote">Le llamamos en menos de 2 horas · Presupuesto gratis y sin compromiso</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="ft">
+  <div class="container">
+    <div class="ft-top">
+      <div>
+        <div class="ft-logo">
+          <div class="ft-bolt"></div>
+          <span class="ft-brand">ELECTRO<span>CANTABRIA</span></span>
+        </div>
+        <p class="ft-desc">Electricistas de confianza en Torrelavega y toda Cantabria. 18 años de experiencia, instalaciones certificadas y urgencias 24 horas.</p>
+        <a href="tel:942000000" class="ft-tel" aria-label="Llamar">942 000 000</a>
+      </div>
+      <div>
+        <div class="ft-ct">Servicios</div>
+        <ul class="ft-ul">
+          <li>Instalaciones eléctricas</li>
+          <li>Cuadros eléctricos</li>
+          <li>Electricidad industrial</li>
+          <li>Urgencias 24h</li>
+          <li>Domótica</li>
+          <li>Energía solar</li>
+        </ul>
+      </div>
+      <div>
+        <div class="ft-ct">Zona de trabajo</div>
+        <ul class="ft-ul">
+          <li>Torrelavega</li>
+          <li>Santander</li>
+          <li>Camargo</li>
+          <li>Castro Urdiales</li>
+          <li>Laredo</li>
+          <li>Toda Cantabria</li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft-bot">
+      <p class="ft-copy">© 2026 Electro Cantabria · Calle Mayor 45, Torrelavega · <a href="mailto:info@electrocantabria.es">info@electrocantabria.es</a></p>
+      <div class="ft-badge">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        URGENCIAS 24H
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<!--
+INSTRUCCIONES PARA EL DUEÑO DEL NEGOCIO:
+1. El botón de WhatsApp abre un chat con un mensaje ya escrito
+2. Responda en menos de 2 horas — eso es lo que el cliente espera
+3. Active el mensaje automático de WhatsApp Business si no puede responder rápido:
+   "Gracias por contactarnos. En breve le atendemos personalmente."
+-->
+<a href="https://wa.me/34600000000?text=Hola%2C%20necesito%20un%20electricista%20en%20Torrelavega.%20%C2%BFEst%C3%A1n%20disponibles%3F"
+   class="wa-btn" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/>
+  </svg>
+  <span class="wa-tip">¿Hablamos por WhatsApp?</span>
+</a>
+
+<!-- NOTA PARA EL CLIENTE: Para aparecer en Google Maps, da de alta tu negocio en https://business.google.com — es gratis y fundamental para aparecer en búsquedas locales. -->
+
+<script>
+// Navbar scroll
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => nav.classList.toggle('sc', scrollY > 50));
+
+// Fade-in on scroll
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('vis'); obs.unobserve(e.target); } });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.fi').forEach(el => obs.observe(el));
+
+// Counter animation
+function count(el) {
+  const target = +el.dataset.count, dur = 2000;
+  const step = target / (dur / 16);
+  let cur = 0;
+  const t = setInterval(() => {
+    cur = Math.min(cur + step, target);
+    el.textContent = Math.floor(cur).toLocaleString('es-ES');
+    if (cur >= target) clearInterval(t);
+  }, 16);
+}
+const cobs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { count(e.target); cobs.unobserve(e.target); } });
+}, { threshold: 0.5 });
+document.querySelectorAll('[data-count]').forEach(el => cobs.observe(el));
+
+// Form: open WhatsApp with form data
+document.getElementById('cform').addEventListener('submit', e => {
+  e.preventDefault();
+  const n = e.target.nombre.value.trim();
+  const t = e.target.telefono.value.trim();
+  if (!n || !t) { alert('Por favor, indique su nombre y teléfono.'); return; }
+  const s = e.target.servicio.value || 'no especificado';
+  const m = e.target.mensaje.value.trim();
+  const txt = encodeURIComponent(`Hola, me llamo ${n} y quiero presupuesto para: ${s}. ${m} Mi teléfono es ${t}.`);
+  window.open(`https://wa.me/34600000000?text=${txt}`, '_blank');
+});
+
+// Mobile menu
+document.getElementById('ham').addEventListener('click', () => {
+  const nl = document.getElementById('navLinks');
+  const open = nl.style.display === 'flex';
+  nl.style.cssText = open ? '' : 'display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:rgba(10,10,10,.98);padding:1.5rem;gap:1.25rem;border-bottom:1px solid rgba(255,215,0,.12)';
+});
+</script>
+</body>
+</html>
